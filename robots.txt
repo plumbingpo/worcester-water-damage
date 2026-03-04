@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://worcesterrestoration.com/sitemap.xml
